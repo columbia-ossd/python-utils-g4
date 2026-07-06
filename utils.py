@@ -6,7 +6,7 @@ A collection of utilities for working with lists.
 Finds the largest value in the list.
 """
 def largest(lst):
-    return lst[find_largest(lst, 0)]
+    return lst[findLargest(lst, 0)]
 
 """
 Returns the arithmetic mean of the numerical values in the list.
@@ -43,7 +43,7 @@ at index "start"
 def findLargest(lst, start):
     max = lst[start]
     idx = start
-    for i in range(start, len(lst)):
+    for i in range(start + 1, len(lst)):
         if lst[i] > max:
             max = lst[i]
             idx = i
@@ -56,7 +56,7 @@ at index "start"
 def findSmallest(lst, start):
     max = lst[start]
     idx = start
-    for i in range(start, len(lst)):
+    for i in range(start + 1, len(lst)):
         if lst[i] < max:
             max = lst[i]
             idx = i
