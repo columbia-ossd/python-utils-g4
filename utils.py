@@ -9,6 +9,21 @@ def largest(lst):
     return lst[find_largest(lst, 0)]
 
 """
+Returns the arithmetic mean of the numerical values in the list.
+Ignores non-numeric values; returns 0 if there are no numbers.
+"""
+def average(lst):
+    total = 0
+    count = 0
+    for x in lst:
+        if isinstance(x, (int, float)):
+            total += x
+            count += 1
+    if count == 0:
+        return 0
+    return total / count
+
+"""
 Sorts the list according to the "natural order" of the values.
 Sorts ascending if "asc" is True, and descending if it is False.
 """
